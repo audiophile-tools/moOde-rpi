@@ -675,4 +675,4 @@ document.addEventListener('DOMContentLoaded', () => {
     socket.on('disconnect', () => {
         console.log('Disconnected from server');
     });
-});
+});// Ref: 725749546
